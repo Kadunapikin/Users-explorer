@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, useCallback } from "react";
 import { fetchUsers, User } from "../services/users.service";
 export const useUsers = () => {
